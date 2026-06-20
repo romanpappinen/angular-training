@@ -1,0 +1,7 @@
+<h2>Divider</h2>
+<p>Select a number to divide the result with:</p>
+<select [(ngModel)]="divisor">
+  <option *ngFor="let n of numbers" [value]="n">{{ n }}</option>
+</select>
+<button (click)="divide()">Divide</button>
+<p *ngIf="divResult !== null">{{ result }} / {{ divisor }} = {{ divResult }}</p>

@@ -1,0 +1,8 @@
+.container {
+  padding: 20px;
+  border-radius: 8px;
+  margin: 10px;
+}
+.job { margin-bottom: 20px; border-bottom: 1px solid #ddd; padding-bottom: 10px; }
+.company { color: #888; font-style: italic; }
+li { margin: 5px 0; }

@@ -1,0 +1,4 @@
+<h1>Property and Event Binding</h1>
+<button [style.backgroundColor]="isGreen ? 'green' : 'red'" (click)="onClick()">Click me</button>
+<p *ngIf="showMessage">{{ text }}</p>
+<input *ngIf="showMessage" [(ngModel)]="text" />

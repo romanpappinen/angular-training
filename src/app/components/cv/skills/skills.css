@@ -1,0 +1,6 @@
+.container {
+  padding: 20px;
+  border-radius: 8px;
+  margin: 10px;
+}
+li { margin: 8px 0; font-size: 16px; }

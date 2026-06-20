@@ -1,0 +1,5 @@
+<h2>Random Number Generator</h2>
+<p>This app generates a random number and adds it to your input number.</p>
+<input type="number" [(ngModel)]="inputNumber" placeholder="Enter a number" />
+<button (click)="generate()">Generate</button>
+<p *ngIf="result !== null">{{ randomNumber }} + {{ inputNumber }} = {{ result }}</p>

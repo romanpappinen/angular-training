@@ -1,0 +1,23 @@
+<button (click)="setView('name')">Name</button>
+<button (click)="setView('age')">Age</button>
+<button (click)="setView('job')">Job</button>
+<p>Total clicks: {{ clickCount }}</p>
+
+@switch (view) {
+  @case ('name') {
+    <h2>Name</h2>
+    <p>My name is Roman.</p>
+  }
+  @case ('age') {
+    <h2>Age</h2>
+    <p>I am 100 years old.</p>
+  }
+  @case ('job') {
+    <h2>Job</h2>
+    <p>I am a student.</p>
+  }
+  @default {
+    <h2>Default</h2>
+    <p>Please select a view.</p>
+  }
+}

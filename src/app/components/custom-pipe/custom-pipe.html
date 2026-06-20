@@ -1,0 +1,8 @@
+<h2>Custom Pipe</h2>
+<input [(ngModel)]="inputText" placeholder="Enter text" />
+<button (click)="transform()">Transform</button>
+<div *ngIf="show">
+  <p>Original: {{ inputText }}</p>
+  <p>Reversed: {{ inputText | custom:'reverse' }}</p>
+  <p>Letters only: {{ inputText | custom:'lettersOnly' }}</p>
+</div>
