@@ -1,0 +1,12 @@
+<div class="container">
+  <h1>Text Editor</h1>
+  <textarea [(ngModel)]="text" placeholder="Type something here..."></textarea>
+  <div class="buttons">
+    <button (click)="toUpperCase()">Uppercase</button>
+    <button (click)="toLowerCase()">Lowercase</button>
+    <button (click)="reverse()">Reverse</button>
+    <button (click)="clear()">Clear</button>
+  </div>
+  <p *ngIf="text">Characters: {{ text.length }}</p>
+  <p *ngIf="text">Words: {{ wordCount() }}</p>
+</div>
